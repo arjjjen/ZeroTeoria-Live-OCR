@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.pytest_cache/
+
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Generated output (recordings, reports, benchmark)
+output/
+*.mp4
+*.wav
+*-ffmpeg.log
+*-audit/
+results.json
+results.csv
+audit.html
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Editors and OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

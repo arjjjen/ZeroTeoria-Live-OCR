@@ -1,0 +1,82 @@
+[
+  {
+    "file": "crop-01.png",
+    "expected": "4",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-02.png",
+    "expected": "9",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-03.png",
+    "expected": "13",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-04.png",
+    "expected": "17",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-05.png",
+    "expected": "19",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-06.png",
+    "expected": "20",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-07.png",
+    "expected": "8/18",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-08.png",
+    "expected": "5/15",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-09.png",
+    "expected": "4",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-10.png",
+    "expected": "9",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-11.png",
+    "expected": "13",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-12.png",
+    "expected": "17",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-13.png",
+    "expected": "19",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-14.png",
+    "expected": "20",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-15.png",
+    "expected": "8/18",
+    "source": "synthetic"
+  },
+  {
+    "file": "crop-16.png",
+    "expected": "5/15",
+    "source": "synthetic"
+  }
+]
