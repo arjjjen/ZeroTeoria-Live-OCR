@@ -60,8 +60,8 @@ I risultati misurati finora sono riportati in [Test e risultati](#test-e-risulta
 
 ## Video YouTube
 
-<!-- Inserire qui il link al video quando sarà pubblicato, per esempio:
-[![Guarda il video](docs/images/control.png)](https://www.youtube.com/watch?v=ID_VIDEO) -->
+
+[![Guarda il video](docs/images/control.png)](https://www.youtube.com/watch?v=9mceyXkXlng)
 
 Il link al video verrà aggiunto qui dopo la pubblicazione.
 
