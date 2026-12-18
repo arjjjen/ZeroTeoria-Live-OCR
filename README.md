@@ -62,8 +62,7 @@ I risultati misurati finora sono riportati in [Test e risultati](#test-e-risulta
 
 
 [![Guarda il video](docs/images/control.png)](https://www.youtube.com/watch?v=9mceyXkXlng)
-
-Il link al video verrà aggiunto qui dopo la pubblicazione.
+https://www.youtube.com/watch?v=9mceyXkXlng
 
 ## Funzionalità
 
